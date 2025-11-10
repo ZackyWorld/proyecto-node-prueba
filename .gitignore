@@ -1,0 +1,7 @@
+# Directorio de dependencias de Node
+node_modules/
+
+# Archivos de depuración y logs
+*.log
+npm-debug.log*
+.DS_Store
